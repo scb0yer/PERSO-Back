@@ -115,5 +115,6 @@ module.exports = [
     "activity": "proportionality",
     "mode": "factor",
     "exerciceId": "df8fd80aa5884cee217b9d12"
-  }
+  },
+  {"activity":"proportionality","mode":"mixed","exerciceId":"d4f14eae6dbd1cbd366aa9ef"}
 ].filter(item => /^[a-f0-9]{24}$/i.test(item.exerciceId));

@@ -42,6 +42,14 @@ const exercises = [
     difficulty: 3,
     rewardPolicy: "standard5",
   },
+  {
+    _id: "d4f14eae6dbd1cbd366aa9ef",
+    name: "Compléter dans les deux sens",
+    subject: "Mathématiques",
+    area: "Proportionnalité",
+    difficulty: 4,
+    rewardPolicy: "standard5",
+  },
 ];
 async function main() {
   if (!process.env.MONGODB_URL)

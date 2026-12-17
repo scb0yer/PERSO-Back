@@ -21,7 +21,7 @@ const order=[
     [
       "compare",
       "unit",
-      "factor"
+      "factor", "mixed"
     ]
   ]
 ];
