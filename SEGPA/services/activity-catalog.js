@@ -90,5 +90,30 @@ module.exports = [
     "exerciceId": "6f00c0ec5425b5ed8870553a",
     "activity": "statistics",
     "mode": "range"
+  },
+  {
+    "activity": "percentages",
+    "mode": "rate",
+    "exerciceId": "c32604341170293028bbd752"
+  },
+  {
+    "activity": "percentages",
+    "mode": "count",
+    "exerciceId": "ca14bbc988155e4cb28bb409"
+  },
+  {
+    "activity": "proportionality",
+    "mode": "compare",
+    "exerciceId": "916c1742b56444462ffda251"
+  },
+  {
+    "activity": "proportionality",
+    "mode": "unit",
+    "exerciceId": "723e22801049c0b3892be201"
+  },
+  {
+    "activity": "proportionality",
+    "mode": "factor",
+    "exerciceId": "df8fd80aa5884cee217b9d12"
   }
 ].filter(item => /^[a-f0-9]{24}$/i.test(item.exerciceId));
